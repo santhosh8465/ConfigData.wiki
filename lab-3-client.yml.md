@@ -1,1 +1,1 @@
-king-cricket: virat kohli
+lucky-word: virat 
