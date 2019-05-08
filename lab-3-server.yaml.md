@@ -1,1 +1,4 @@
-Welcome to the ConfigData wiki!
+lucky-word:
+-'virat'
+-'kohli'
+-'king'
