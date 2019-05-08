@@ -1,2 +1,2 @@
 ---
-lucky-word: virat 
+lucky-word: Irish
