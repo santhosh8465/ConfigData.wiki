@@ -1,4 +1,1 @@
-'king-cricket':
-    -'virat'
-    -'kohli'
-    -'king'
+king-cricket: virat kohli
