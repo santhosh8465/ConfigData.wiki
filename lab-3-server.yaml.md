@@ -1,4 +1,4 @@
 lucky-word:
--'virat'
--'kohli'
--'king'
+    -'virat'
+    -'kohli'
+    -'king'
