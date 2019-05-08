@@ -1,4 +1,4 @@
-king-cricket:
+'king-cricket':
     -'virat'
     -'kohli'
     -'king'
